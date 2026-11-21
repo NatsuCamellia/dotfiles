@@ -1,6 +1,7 @@
 return {
 	'smart-splits-nvim/smart-splits.nvim',
 	lazy = false, -- backend-tmux must load at startup to set @pane-is-vim
+	cond = vim.env.HERDR_ENV ~= '1', -- use herdr-splits for Herdr
 	config = function(_, opts)
 		-- A custom `config` replaces lazy.nvim's automatic setup(opts) call,
 		-- so call it explicitly; otherwise no mux backend is registered.

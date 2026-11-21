@@ -16,10 +16,6 @@ auto_switch = false
 [keys]
 prefix = "ctrl+space"
 detach = "prefix+d"
-resize_pane_left = "alt+h"
-resize_pane_right = "alt+l"
-resize_pane_up = "alt+k"
-resize_pane_down = "alt+j"
 navigate_workspace_up = "k"
 navigate_workspace_down = "j"
 rename_tab = "prefix+,"
@@ -30,23 +26,39 @@ focus_agent = "alt+1..9"
 [[keys.command]]
 key = "ctrl+h"
 type = "plugin_action"
-command = "smart-splits-backend-herdr.left"
-description = "navigate left (neovim/herdr)"
+command = "herdr-splits.nav-left"
 
 [[keys.command]]
 key = "ctrl+j"
 type = "plugin_action"
-command = "smart-splits-backend-herdr.down"
-description = "navigate down (neovim/herdr)"
+command = "herdr-splits.nav-down"
 
 [[keys.command]]
 key = "ctrl+k"
 type = "plugin_action"
-command = "smart-splits-backend-herdr.up"
-description = "navigate up (neovim/herdr)"
+command = "herdr-splits.nav-up"
 
 [[keys.command]]
 key = "ctrl+l"
 type = "plugin_action"
-command = "smart-splits-backend-herdr.right"
-description = "navigate right (neovim/herdr)"
+command = "herdr-splits.nav-right"
+
+[[keys.command]]
+key = "alt+h"
+type = "plugin_action"
+command = "herdr-splits.resize-left"
+
+[[keys.command]]
+key = "alt+j"
+type = "plugin_action"
+command = "herdr-splits.resize-down"
+
+[[keys.command]]
+key = "alt+k"
+type = "plugin_action"
+command = "herdr-splits.resize-up"
+
+[[keys.command]]
+key = "alt+l"
+type = "plugin_action"
+command = "herdr-splits.resize-right"
