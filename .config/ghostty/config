@@ -14,3 +14,12 @@ shell-integration-features = no-cursor
 
 config-file = ?config.local
 
+# macOS
+macos-option-as-alt = true
+macos-icon = custom
+macos-custom-icon = ~/.config/ghostty/catppuccin-macchiato.icns
+
+# Linux GTK
+gtk-titlebar-style = tabs
+gtk-toolbar-style = flat
+window-theme = ghostty
