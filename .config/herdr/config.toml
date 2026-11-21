@@ -1,0 +1,52 @@
+onboarding = false
+
+[ui]
+status_indicators = "symbols"
+
+[ui.sound]
+enabled = true
+
+[ui.toast]
+delivery = "herdr"
+
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[keys]
+prefix = "ctrl+space"
+detach = "prefix+d"
+resize_pane_left = "alt+h"
+resize_pane_right = "alt+l"
+resize_pane_up = "alt+k"
+resize_pane_down = "alt+j"
+navigate_workspace_up = "k"
+navigate_workspace_down = "j"
+rename_tab = "prefix+,"
+split_horizontal = "prefix+s"
+reload_config = "prefix+r"
+focus_agent = "alt+1..9"
+
+[[keys.command]]
+key = "ctrl+h"
+type = "plugin_action"
+command = "smart-splits-backend-herdr.left"
+description = "navigate left (neovim/herdr)"
+
+[[keys.command]]
+key = "ctrl+j"
+type = "plugin_action"
+command = "smart-splits-backend-herdr.down"
+description = "navigate down (neovim/herdr)"
+
+[[keys.command]]
+key = "ctrl+k"
+type = "plugin_action"
+command = "smart-splits-backend-herdr.up"
+description = "navigate up (neovim/herdr)"
+
+[[keys.command]]
+key = "ctrl+l"
+type = "plugin_action"
+command = "smart-splits-backend-herdr.right"
+description = "navigate right (neovim/herdr)"
