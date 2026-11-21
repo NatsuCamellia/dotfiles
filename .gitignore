@@ -1,5 +1,8 @@
 .config/git/config.local
 
+.config/herdr/*
+!.config/herdr/config.toml
+
 .config/tmux/plugins
 
 .config/zsh/.zcompdump
