@@ -8,6 +8,7 @@ bold-color = white
 
 background = black
 background-opacity = 0.8
+background-blur = true
 cursor-style-blink = true
 shell-integration-features = no-cursor
 
