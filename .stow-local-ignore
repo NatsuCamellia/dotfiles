@@ -3,6 +3,7 @@
 .gitmodules
 
 scripts
+tools
 README.md
 
 .DS_Store

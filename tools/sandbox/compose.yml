@@ -1,0 +1,24 @@
+name: agent-sandbox
+
+services:
+  sandbox:
+    build: 
+      context: .
+      args: { UID: "1000", GID: "1000" }
+    container_name: agent-sandbox
+    hostname: sandbox
+    restart: unless-stopped
+    init: true
+    command: sleep infinity
+    working_dir: /workspace
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ../:/workspace
+      - ./:/workspace/.sandbox:ro
+      - claude-config:/home/agent/.claude
+      # - ../.git:/workspace/.git:ro
+
+volumes:
+  claude-config:
