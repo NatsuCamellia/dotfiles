@@ -3,23 +3,31 @@
 ## Prerequisites
 
 - `git`
-- `stow`
+- [`just`](https://github.com/casey/just) (`brew install just` / `sudo dnf install just` / `sudo apt install just`)
 
 ## Install
 
-You can change `~/dotfiles` to any directory you want, but make sure `~` to be the direct parent directory.
-
 ```
-git clone --recurse-submodules --shallow-submodules <repo-url> ~/dotfiles
+git clone https://github.com/NatsuCamellia/dotfiles.git ~/dotfiles
 cd ~/dotfiles
-git config submodule.recurse true
-stow .
+just setup   # = just deps + just update + just stow
 ```
+
+`just deps` installs `git`, `stow`, `tmux` and `neovim`:
+
+- macOS: Homebrew
+- Fedora: dnf
+- Ubuntu/Debian: apt for `git` and `stow`; neovim from the official release tarball and tmux built from the official release source, both into `~/.local/stow/<pkg>`. Pin versions with `NVIM_VERSION=v0.11.5 TMUX_VERSION=3.5a just deps`.
+
+`just stow` creates `~/.config` and `~/.local/{bin,lib,share,state}` first (so stow links files inside them instead of replacing the whole directory with a symlink), then:
+
+- `just stow-dotfiles`: `stow .` from the repo into `~`
+- `just stow-local`: stows every package in `~/.local/stow` into `~/.local`
 
 ## Update
 
 ```
-git pull
+just update   # git pull + shallow submodule update
 ```
 
 ## Tool-Specific Instructions
