@@ -70,6 +70,16 @@ stow-local: _mkdirs
     echo "Stowing ${pkgs[*]} into {{ prefix }}"
     stow --dir="{{ stow_dir }}" --target="{{ prefix }}" --restow "${pkgs[@]}"
 
+# Build tools/sandbox/Dockerfile as the `agent-sbx` image, e.g. `just sandbox-build --no-cache`
+sandbox-build *args:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    if ! command -v docker >/dev/null; then
+        echo "error: docker not found" >&2
+        exit 1
+    fi
+    docker build --pull -t {{ quote(sandbox_image) }} {{ args }} {{ sandbox_dir }}
+
 # Create real directories first so stow doesn't fold them into one symlink
 [private]
 _mkdirs:
