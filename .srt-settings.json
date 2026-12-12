@@ -1,0 +1,64 @@
+{
+  "allowPty": true,
+  "filesystem": {
+    "denyRead": [
+      "~",
+      "**/.env",
+      "**/.env.*",
+      "/Volumes"
+    ],
+    "allowRead": [
+      ".",
+      "~/.srt-settings.json",
+      "~/.claude",
+      "~/.claude.json",
+      "~/.config/git",
+      "~/.local/bin/claude",
+      "~/.local/share/claude"
+    ],
+    "allowWrite": [
+      ".",
+      "~/.claude.json",
+      "~/.claude/backups",
+      "~/.claude/cache",
+      "~/.claude/debug",
+      "~/.claude/file-history",
+      "~/.claude/history.jsonl",
+      "~/.claude/jobs",
+      "~/.claude/paste-cache",
+      "~/.claude/plans",
+      "~/.claude/projects",
+      "~/.claude/session-env",
+      "~/.claude/sessions",
+      "~/.claude/shell-snapshots",
+      "~/.claude/todos",
+      "~/.claude/telemetry"
+    ],
+    "denyWrite": []
+  },
+  "network": {
+    "allowedDomains": [
+      "api.anthropic.com",
+      "claude.ai",
+      "platform.claude.com",
+      "github.com",
+      "api.github.com",
+      "codeload.github.com",
+      "raw.githubusercontent.com",
+      "objects.githubusercontent.com",
+      "developer.mozilla.org",
+      "docs.python.org",
+      "stackoverflow.com",
+      "pkg.go.dev",
+      "docs.rs"
+    ],
+    "deniedDomains": [],
+    "deniedResolvedAddresses": [
+      "10.0.0.0/8",
+      "172.16.0.0/12",
+      "192.168.0.0/16",
+      "100.64.0.0/10",
+      "fc00::/7"
+    ]
+  }
+}
