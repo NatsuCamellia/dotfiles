@@ -14,7 +14,8 @@
       "~/.claude.json",
       "~/.config/git",
       "~/.local/bin/claude",
-      "~/.local/share/claude"
+      "~/.local/share/claude",
+      "/private/tmp/claude-*"
     ],
     "allowWrite": [
       ".",
@@ -32,7 +33,8 @@
       "~/.claude/sessions",
       "~/.claude/shell-snapshots",
       "~/.claude/todos",
-      "~/.claude/telemetry"
+      "~/.claude/telemetry",
+      "/private/tmp/claude-*"
     ],
     "denyWrite": []
   },
