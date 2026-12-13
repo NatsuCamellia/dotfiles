@@ -10,9 +10,11 @@
     "allowRead": [
       ".",
       "~/.srt-settings.json",
+      "~/dotfiles/.srt-settings.json",
       "~/.claude",
       "~/.claude.json",
       "~/.config/git",
+      "~/dotfiles/.config/git",
       "~/.local/bin/claude",
       "~/.local/share/claude",
       "/private/tmp/claude-*"
