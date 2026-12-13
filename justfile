@@ -99,12 +99,12 @@ _deps-brew:
 
 [private]
 _deps-dnf:
-    sudo dnf install -y git stow tmux neovim
+    sudo dnf install -y git stow tmux neovim zsh
 
 [private]
 _deps-apt:
     sudo apt-get update
-    sudo apt-get install -y git stow curl ca-certificates tar
+    sudo apt-get install -y git stow curl ca-certificates tar zsh
     {{ just }} install-nvim
     {{ just }} install-tmux
 
